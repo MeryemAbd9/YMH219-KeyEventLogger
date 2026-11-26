@@ -38,15 +38,17 @@
             // 
             // lstLog
             // 
+            lstLog.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             lstLog.FormattingEnabled = true;
-            lstLog.Location = new Point(25, 28);
+            lstLog.Location = new Point(65, 138);
             lstLog.Name = "lstLog";
-            lstLog.Size = new Size(228, 124);
+            lstLog.Size = new Size(500, 164);
             lstLog.TabIndex = 0;
             // 
             // btnStart
             // 
-            btnStart.Location = new Point(25, 208);
+            btnStart.Anchor = AnchorStyles.Bottom;
+            btnStart.Location = new Point(12, 488);
             btnStart.Name = "btnStart";
             btnStart.Size = new Size(94, 29);
             btnStart.TabIndex = 1;
@@ -56,7 +58,8 @@
             // 
             // btnStop
             // 
-            btnStop.Location = new Point(159, 207);
+            btnStop.Anchor = AnchorStyles.Bottom;
+            btnStop.Location = new Point(222, 488);
             btnStop.Name = "btnStop";
             btnStop.Size = new Size(94, 29);
             btnStop.TabIndex = 2;
@@ -66,24 +69,29 @@
             // 
             // btnClear
             // 
-            btnClear.Location = new Point(295, 208);
+            btnClear.Anchor = AnchorStyles.Bottom;
+            btnClear.Location = new Point(440, 487);
             btnClear.Name = "btnClear";
             btnClear.Size = new Size(94, 29);
             btnClear.TabIndex = 3;
             btnClear.Text = "Temizle";
             btnClear.UseVisualStyleBackColor = true;
+            btnClear.Click += btnClear_Click;
             // 
             // btnSave
             // 
-            btnSave.Location = new Point(443, 208);
+            btnSave.Anchor = AnchorStyles.Bottom;
+            btnSave.Location = new Point(636, 487);
             btnSave.Name = "btnSave";
             btnSave.Size = new Size(94, 29);
             btnSave.TabIndex = 4;
             btnSave.Text = "Kaydet";
             btnSave.UseVisualStyleBackColor = true;
+            btnSave.Click += btnSave_Click;
             // 
             // lblStatus
             // 
+            lblStatus.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             lblStatus.AutoSize = true;
             lblStatus.Location = new Point(650, 28);
             lblStatus.Name = "lblStatus";
@@ -95,7 +103,7 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(802, 623);
             Controls.Add(lblStatus);
             Controls.Add(btnSave);
             Controls.Add(btnClear);
@@ -106,6 +114,7 @@
             Name = "Form1";
             Text = "Key Event Logger";
             KeyDown += Form1_KeyDown;
+            KeyPress += Form1_KeyPress;
             ResumeLayout(false);
             PerformLayout();
         }
