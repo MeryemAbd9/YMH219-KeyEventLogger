@@ -105,6 +105,7 @@
             KeyPreview = true;
             Name = "Form1";
             Text = "Key Event Logger";
+            KeyDown += Form1_KeyDown;
             ResumeLayout(false);
             PerformLayout();
         }
