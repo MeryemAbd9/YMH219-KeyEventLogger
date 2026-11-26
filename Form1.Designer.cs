@@ -52,6 +52,7 @@
             btnStart.TabIndex = 1;
             btnStart.Text = "Başlat";
             btnStart.UseVisualStyleBackColor = true;
+            btnStart.Click += btnStart_Click;
             // 
             // btnStop
             // 
